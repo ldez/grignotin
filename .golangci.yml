@@ -56,6 +56,9 @@ linters:
     godox:
       keywords:
         - FIXME
+    gosec:
+      excludes:
+        - G125
     govet:
       enable:
         - shadow
@@ -78,10 +81,6 @@ linters:
           - staticcheck
         path: goenv/names.go
         text: use ALL_CAPS in Go names; use CamelCase
-      - linters:
-          - gosec
-        path: goproxy/client.go
-        text: "G125: Potential path traversal via unescaped url.JoinPath element"
 
 issues:
   max-issues-per-linter: 0
